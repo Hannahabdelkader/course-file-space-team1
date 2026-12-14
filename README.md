@@ -17,4 +17,6 @@ Students receive course materials through many different channels such as WhatsA
 - Instructors and teaching assistants
 
 ## Benefits
-_To be added by a team member through a Pull Request._
+- All course materials are stored in one place that is easy to access.
+- Files are saved in the cloud, so they are not lost with a phone or flash drive.
+- Everyone sees the latest version of each file._
